@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zoevolve/zoevolve.github.io/main/assets/img/logo.png" width="140" alt="ZoEvolve Lab" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zoevolve/zoevolve.github.io/main/assets/img/logo-white.svg" />
+    <img src="https://raw.githubusercontent.com/zoevolve/zoevolve.github.io/main/assets/img/logo-dark.svg" width="320" alt="zoevolve" />
+  </picture>
 </p>
 
 <h1 align="center">ZoEvolve Lab · 源衍万物</h1>
